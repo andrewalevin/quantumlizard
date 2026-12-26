@@ -1,5 +1,12 @@
 # Quantum Lizard
 
+[![GitHub Tag](https://img.shields.io/github/v/tag/andrewalevin/quantumlizard?logo=github&logoColor=white)](https://github.com/andrewalevin/quantumlizard/tags)
+[![PyPI Release](https://github.com/andrewalevin/quantumlizard/actions/workflows/release-pypi.yml/badge.svg)](https://github.com/andrewalevin/quantumlizard/actions/workflows/release-pypi.yml)
+[![PyPI](https://img.shields.io/pypi/v/quantumlizard?logo=pypi&logoColor=white)](https://pypi.org/project/quantumlizard/)
+
+https://github.com/andrewalevin/quantumlizard
+
+
 Small Python package and CLI for creating short links and changing their
 destinations through multiple providers.
 
